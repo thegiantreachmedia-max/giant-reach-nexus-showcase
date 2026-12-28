@@ -1,31 +1,54 @@
-# Giant Reach Nexus
+# The Giant Reach
 
-**A website and product-information experience for The Giant Reach's immigration-business software.**
+**Custom software for professional services firms.**
 
-This repository is a public project showcase. The website source code is maintained separately from this showcase.
+This repository is a public showcase of The Giant Reach website and its product and service positioning. The production website source code is maintained in a separate private repository.
 
-## Who it's for
+## What The Giant Reach does
 
-Giant Reach Nexus presents software and workflow solutions for immigration consultants, visa agencies and study-abroad businesses. It explains how The Giant Reach's products are intended to help these teams capture enquiries, qualify prospects, manage client cases and understand business performance.
+The Giant Reach builds custom software that helps professional services firms manage client relationships, coordinate service delivery, organise complex work and improve business operations.
 
-## Key features
+The focus is practical software shaped around real operational requirements—not generic templates or technology for its own sake.
 
-- **Product and feature pages** — explains the enquiry capture, qualification, client CRM, case management, follow-up and reporting capabilities described by the product.
-- **Audience-specific pages** — provides tailored information for independent immigration consultants, visa agencies and study-abroad businesses.
-- **Lead capture and contact paths** — includes contact and enquiry flows for visitors interested in the company's software and services.
-- **Content and resources** — includes blog, resource and FAQ pages to help immigration businesses understand relevant workflows.
-- **Search and analytics foundations** — includes page metadata, sitemap generation, robots.txt and Google Tag Manager integration.
+## Who we serve
 
-## Tech stack
+- Professional services firms
+- Law firms
+- Accounting and advisory firms
+- Recruitment and staffing businesses
+- Immigration and study-abroad consultancies
+- Other service businesses with complex client workflows
 
-- JavaScript
-- React
+## What we build
 
+- **Custom business software** — systems designed around a firm's specific processes and service model.
+- **CRM and client management** — organise enquiries, relationships, pipelines and follow-up.
+- **Client portals** — give clients a structured place to access information, documents and updates.
+- **Case and matter management** — coordinate records, tasks, documents and service delivery.
+- **Workflow automation** — reduce repetitive administration and make important steps more reliable.
+- **Systems integration and internal tools** — connect business software and give teams better operational visibility.
 
-## Status
+## Products
 
-Website source code is present in the private repository. The current production deployment and domain mapping have not been independently verified.
+### [VisaByte](https://visabyte.thegiantreach.com)
+A specialised workspace for study-abroad agencies and immigration consultancies to manage student enquiries, applications, documents, tasks and client communication.
 
-## About
+Explore: https://www.thegiantreach.com/products
 
-Built by [The Giant Reach](https://www.thegiantreach.com), a software company for immigration entrepreneurs, visa consultants, immigration firms and study-abroad businesses in Africa.
+## Website
+
+**[thegiantreach.com](https://www.thegiantreach.com)**
+
+The website includes information about our capabilities, the professional services firms we serve, products, resources and ways to work with us.
+
+## About the founder
+
+The Giant Reach was founded by **[Opeyemi Akinremi](https://www.thegiantreach.com/portfolio)**, a Product Engineer building B2B and operational software for professional services businesses.
+
+## Repository note
+
+This is a public project and company showcase. The production website's application source code is maintained separately in a private repository. This repository does not contain the complete website implementation.
+
+---
+
+**The Giant Reach — Systems, not hustle.**
